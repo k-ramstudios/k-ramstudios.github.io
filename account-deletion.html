@@ -1,0 +1,85 @@
+HTML
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hesap ve Veri Silme / Account Deletion — K-RAM Studios</title>
+  <style>
+    :root { --bg:#0d0b14; --card:#171324; --border:#2d2447; --accent:#a855f7; --text:#f3f0ff; --muted:#b7adc9; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { max-width:860px; margin:0 auto; padding:40px 20px; }
+    .nav { display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; margin-bottom:24px; }
+    a { color:#c084fc; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .pill { padding:6px 12px; border:1px solid var(--border); border-radius:8px; background:var(--card); font-size:0.9rem; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:26px; margin-bottom:24px; }
+    h1 { margin:0 0 8px; font-size:1.7rem; }
+    h2 { margin-top:22px; font-size:1.15rem; color:#e9d5ff; }
+    .meta { color:var(--muted); font-size:0.92rem; margin-bottom:16px; }
+    .box { background:#211a33; border-left:4px solid var(--accent); padding:14px 16px; border-radius:8px; margin:16px 0; }
+    ul, ol { padding-left:20px; }
+    li { margin-bottom:6px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="nav">
+      <a href="/">← K-RAM Studios</a>
+      <div>
+        <a class="pill" href="#tr">Türkçe</a>
+        <a class="pill" href="#en">English</a>
+      </div>
+    </div>
+
+    <section id="tr" class="card">
+      <h1>Hesap ve Veri Silme Talebi</h1>
+      <p class="meta"><strong>Geliştirici:</strong> K-RAM Studios • <strong>Uygulama:</strong> Tavla - Tavlapp & Gülbahar</p>
+      <p><strong>Tavla - Tavlapp & Gülbahar</strong> hesabınızı ve ilişkili kişisel verilerinizi aşağıdaki adımları izleyerek kalıcı olarak silebilirsiniz.</p>
+
+      <h2>1. Uygulama İçinden Silme</h2>
+      <ol>
+        <li>Uygulamayı açın ve hesabınızla giriş yapın.</li>
+        <li><strong>Ayarlar → Hesap → Hesabımı Sil</strong> seçeneğine dokunun ve işlemi onaylayın.</li>
+      </ol>
+
+      <h2>2. E-posta ile Silme Talebi (Uygulamaya Erişemiyorsanız)</h2>
+      <div class="box">
+        <p style="margin:0;">Hesabınızla ilişkili e-posta adresinden <a href="mailto:tavlapp06@gmail.com?subject=Hesap%20Silme%20Talebi%20-%20Tavla"><strong>tavlapp06@gmail.com</strong></a> adresine, konu satırına <strong>"Hesap Silme Talebi - Tavla"</strong> yazarak kullanıcı adınızı veya hesap e-postanızı iletin.</p>
+      </div>
+      <p>Kimlik doğrulamasının ardından talebiniz en geç <strong>30 gün</strong> içinde tamamlanır ve tarafınıza e-posta ile bilgi verilir.</p>
+
+      <h2>3. Silinen ve Saklanan Veriler</h2>
+      <ul>
+        <li><strong>Kalıcı olarak silinen veriler:</strong> Hesap profili, e-posta adresi, görünen ad, oturum belirteçleri, oyun içi tercihler ve kişisel istatistikler.</li>
+        <li><strong>Geçici olarak saklanabilen kayıtlar:</strong> Güvenlik, hile/suistimal önleme veya yasal yükümlülükler kapsamında gerekli olan anonimleştirilmiş sunucu ve işlem kayıtları en fazla <strong>90 gün</strong> süreyle saklandıktan sonra otomatik olarak temizlenir.</li>
+      </ul>
+    </section>
+
+    <section id="en" class="card">
+      <h1>Account & Data Deletion Request</h1>
+      <p class="meta"><strong>Developer:</strong> K-RAM Studios • <strong>App:</strong> Tavla - Tavlapp & Gülbahar</p>
+      <p>You can permanently delete your <strong>Tavla - Tavlapp & Gülbahar</strong> account and associated personal data using either method below.</p>
+
+      <h2>1. Delete In-App</h2>
+      <ol>
+        <li>Open the app and sign in to your account.</li>
+        <li>Go to <strong>Settings → Account → Delete Account</strong> and confirm the deletion.</li>
+      </ol>
+
+      <h2>2. Request Deletion via Email</h2>
+      <div class="box">
+        <p style="margin:0;">Send an email from your registered email address to <a href="mailto:tavlapp06@gmail.com?subject=Account%20Deletion%20Request%20-%20Tavla"><strong>tavlapp06@gmail.com</strong></a> with the subject <strong>"Account Deletion Request - Tavla"</strong> and include your in-game username or account email.</p>
+      </div>
+      <p>After verifying account ownership, we will complete your deletion request within <strong>30 days</strong> and send you a confirmation email.</p>
+
+      <h2>3. Data Deleted vs. Retained</h2>
+      <ul>
+        <li><strong>Permanently deleted:</strong> Account profile, email address, display name, authentication tokens, in-app preferences, and personal match statistics.</li>
+        <li><strong>Temporarily retained (if applicable):</strong> Minimal security, anti-fraud, or legally required transaction logs may be retained in anonymized form for up to <strong>90 days</strong> before automatic purging.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
